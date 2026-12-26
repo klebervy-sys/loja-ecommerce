@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loja | Entrar</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="login">
+    <section class="cartao">
+      <h2>Sou cliente</h2>
+      <form id="login" class="form">
+        <label>E-mail <input name="email" type="email" required></label>
+        <button class="primario">Entrar na loja</button>
+      </form>
+    </section>
+    <section class="cartao">
+      <details>
+        <summary>Criar conta de cliente</summary>
+        <form id="cadastro" class="form">
+          <label>Nome <input name="nome" maxlength="100" required></label>
+          <label>E-mail <input name="email" type="email" maxlength="150" required></label>
+          <label>Telefone <input name="telefone" maxlength="20"></label>
+          <button class="primario">Cadastrar</button>
+        </form>
+      </details>
+    </section>
+    <section class="cartao">
+      <h2>Sou administrador</h2>
+      <form id="admin" class="form">
+        <label>Senha <input name="senha" type="password" required></label>
+        <button>Entrar no painel</button>
+      </form>
+    </section>
+  </main>
+  <div id="aviso" hidden></div>
+  <script src="/js/comum.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "loja-ecommerce-testes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "db:setup": "node scripts/setup.js",
+    "db:seed": "node scripts/seed.js",
+    "test": "node tests/api.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
